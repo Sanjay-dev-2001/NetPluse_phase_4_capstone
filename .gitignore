@@ -13,3 +13,16 @@ build/
 dist/
 *.egg-info/
 .vscode/
+
+# React / Node
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
